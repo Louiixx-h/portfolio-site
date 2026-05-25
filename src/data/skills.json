@@ -1,0 +1,85 @@
+{
+  "categories": [
+    {
+      "id": "android",
+      "title": "Android Development",
+      "icon": "Smartphone",
+      "description": "Criação de aplicativos nativos modernos, rápidos e focados em UI reativa e arquitetura robusta.",
+      "skills": [
+        { "name": "Kotlin", "level": 95, "icon": "Code" },
+        { "name": "Jetpack Compose", "level": 92, "icon": "Layers" },
+        { "name": "MVVM / Clean Arch", "level": 90, "icon": "GitFork" },
+        { "name": "Retrofit", "level": 88, "icon": "Network" },
+        { "name": "Room Database", "level": 85, "icon": "Database" },
+        { "name": "DataStore", "level": 80, "icon": "Lock" },
+        { "name": "Coroutines", "level": 90, "icon": "Zap" },
+        { "name": "Flow", "level": 88, "icon": "Wind" },
+        { "name": "Material Design 3", "level": 85, "icon": "Palette" }
+      ]
+    },
+    {
+      "id": "gamedev",
+      "title": "Game Development",
+      "icon": "Gamepad2",
+      "description": "Design de mecânicas de gameplay, inteligência artificial, física 2D, shaders e foco em Game Feel.",
+      "skills": [
+        { "name": "Unity Engine", "level": 85, "icon": "Box" },
+        { "name": "C# Scripting", "level": 88, "icon": "Code2" },
+        { "name": "Godot Engine", "level": 90, "icon": "Cpu" },
+        { "name": "GDScript", "level": 92, "icon": "FileCode" },
+        { "name": "Game Feel / Juiciness", "level": 95, "icon": "Sparkles" },
+        { "name": "Shaders (GLSL)", "level": 75, "icon": "Sun" },
+        { "name": "2D Animation", "level": 80, "icon": "Activity" },
+        { "name": "Particles Systems", "level": 88, "icon": "Flame" },
+        { "name": "Boss AI (FSM/BT)", "level": 85, "icon": "Skull" },
+        { "name": "Procedural Systems", "level": 80, "icon": "Map" }
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "icon": "Monitor",
+      "description": "Criação de páginas web interativas, portfólios, dashboards e ferramentas web usando frameworks modernos.",
+      "skills": [
+        { "name": "React", "level": 85, "icon": "Atom" },
+        { "name": "TypeScript", "level": 88, "icon": "ShieldAlert" },
+        { "name": "Vite", "level": 90, "icon": "Zap" },
+        { "name": "HTML5", "level": 95, "icon": "FileText" },
+        { "name": "CSS3 / Flexbox / Grid", "level": 90, "icon": "Layout" },
+        { "name": "Tailwind CSS", "level": 85, "icon": "Wind" },
+        { "name": "Framer Motion", "level": 88, "icon": "Move" }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "icon": "Server",
+      "description": "Desenvolvimento de APIs RESTful estruturadas, seguras, banco de dados relacionais e controle de migrações.",
+      "skills": [
+        { "name": "Java", "level": 88, "icon": "Coffee" },
+        { "name": "Spring Boot", "level": 85, "icon": "Leaf" },
+        { "name": "Spring Security", "level": 80, "icon": "ShieldCheck" },
+        { "name": "JWT Auth", "level": 85, "icon": "KeyRound" },
+        { "name": "PostgreSQL", "level": 82, "icon": "Database" },
+        { "name": "Flyway Migrations", "level": 80, "icon": "RefreshCw" },
+        { "name": "REST APIs", "level": 90, "icon": "Globe" }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools & Workflow",
+      "icon": "Wrench",
+      "description": "Ferramentas de desenvolvimento diárias que garantem produtividade e organização no versionamento de código.",
+      "skills": [
+        { "name": "Git", "level": 90, "icon": "GitBranch" },
+        { "name": "GitHub", "level": 92, "icon": "Github" },
+        { "name": "Figma", "level": 78, "icon": "PenTool" },
+        { "name": "Android Studio", "level": 95, "icon": "Smartphone" },
+        { "name": "VS Code", "level": 90, "icon": "Terminal" },
+        { "name": "IntelliJ IDEA", "level": 85, "icon": "Layers" },
+        { "name": "Blender", "level": 70, "icon": "Box" },
+        { "name": "Krita", "level": 75, "icon": "Image" }
+      ]
+    }
+  ]
+}

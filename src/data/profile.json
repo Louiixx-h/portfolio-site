@@ -1,0 +1,33 @@
+{
+  "name": "Luis Henrique",
+  "title": "Software Engineer | Android Developer | Game Developer",
+  "shortBio": "Sou um engenheiro de software apaixonado por criar experiências digitais interativas, combinando desenvolvimento mobile, arquitetura de software, interfaces modernas e game design.",
+  "aboutText": "Tenho experiência sólida com desenvolvimento Android nativo (Kotlin/Compose), criação de jogos digitais 2D (Unity/Godot), desenvolvimento backend robusto (Java/Spring Boot) e a construção de aplicações web modernas com foco em experiência do usuário e alta performance. Meu objetivo é sempre criar soluções polidas, escaláveis e divertidas.",
+  "avatar": "retro-avatar-svg",
+  "email": "alex.silva.dev@example.com",
+  "location": "São Paulo, Brasil",
+  "stats": [
+    { "name": "Android Dev", "level": 92, "class": "S-Rank" },
+    { "name": "Game Design", "level": 88, "class": "A-Rank" },
+    { "name": "Software Architecture", "level": 90, "class": "S-Rank" },
+    { "name": "Backend REST APIs", "level": 85, "class": "A-Rank" },
+    { "name": "Frontend & UI/UX", "level": 80, "class": "B-Rank" },
+    { "name": "Clean Code & Patterns", "level": 95, "class": "S-Rank" }
+  ],
+  "highlights": [
+    { "title": "Desenvolvimento Android", "description": "Criação de aplicativos nativos de alta performance utilizando Kotlin, Jetpack Compose e arquiteturas modernas." },
+    { "title": "Desenvolvimento de Jogos", "description": "Design e programação de jogos 2D e web games com mecânicas fluidas, shaders e alto nível de game-feel." },
+    { "title": "Arquitetura de Software", "description": "Aplicação de padrões de arquitetura como Clean Architecture, MVVM e SOLID para códigos altamente testáveis." },
+    { "title": "UI/UX & Design de Interfaces", "description": "Criação de layouts responsivos, micro-animações, design systems e foco em usabilidade móvel e web." },
+    { "title": "Sistemas de Backend", "description": "Construção de APIs REST robustas e seguras com Java, Spring Boot, PostgreSQL, Spring Security e migrações." },
+    { "title": "Otimização de Performance", "description": "Perfilamento de aplicativos Android, redução de tempos de renderização e carregamento eficiente de recursos." }
+  ],
+  "achievements": [
+    { "id": "press_start", "title": "Press Start!", "description": "Iniciou o jogo da vida e visitou a tela inicial.", "icon": "Gamepad2" },
+    { "id": "read_bio", "title": "Lore Explorer", "description": "Leu a história e biografia completa do personagem.", "icon": "BookOpen" },
+    { "id": "inspect_skills", "title": "Full Inventory", "description": "Abriu todas as abas de habilidades técnicas.", "icon": "Briefcase" },
+    { "id": "view_project", "title": "Level Select", "description": "Visualizou os detalhes de um dos projetos desenvolvidos.", "icon": "Compass" },
+    { "id": "play_game", "title": "Pro Gamer", "description": "Clicou em 'Jogar na web' para testar um jogo.", "icon": "Trophy" },
+    { "id": "send_contact", "title": "Game Saved", "description": "Enviou uma mensagem e salvou seu progresso.", "icon": "Save" }
+  ]
+}

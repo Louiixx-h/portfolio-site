@@ -1,0 +1,13 @@
+{
+  "siteTitle": "AlexDev // Quest Portfolio",
+  "heroTitle": "Alex Silva",
+  "heroSubtitle": "Software Engineer | Android Developer | Game Developer",
+  "heroPhrase": "Desenvolvendo aplicativos móveis robustos e jogos digitais imersivos com alta performance, design limpo e game-feel refinado.",
+  "enableSound": true,
+  "enableCustomCursor": true,
+  "enableParticles": true,
+  "playButtonText": "PRESS START",
+  "aboutButtonText": "BIO & STATUS",
+  "projectsButtonText": "SELECT LEVEL",
+  "linksButtonText": "SIDE QUESTS"
+}

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "game-verse",
+    "title": "Game Verse",
+    "type": "android",
+    "categoryLabel": "Android App",
+    "description": "Aplicativo mobile de catálogo de jogos inspirado em plataformas como Steam, permitindo explorar jogos, visualizar detalhes e gerenciar perfil.",
+    "longDescription": "O Game Verse é um aplicativo Android nativo projetado para entusiastas de jogos. Ele oferece uma interface fluida baseada no Material Design 3 e se integra a uma API de banco de dados de jogos pública e ao nosso backend próprio. Os usuários podem pesquisar por categorias, adicionar títulos a uma lista de favoritos, gerenciar um perfil com estatísticas de jogador e sincronizar suas preferências com a nuvem.",
+    "technologies": ["Kotlin", "Jetpack Compose", "Retrofit", "DataStore", "Spring Boot", "PostgreSQL", "Coroutines", "Flow"],
+    "image": "game-verse",
+    "githubUrl": "https://github.com/alex-dev/game-verse",
+    "demoUrl": "https://github.com/alex-dev/game-verse/releases/tag/v1.0.0",
+    "playUrl": "",
+    "featured": true,
+    "problemSolved": "Centralizar informações de jogos em uma interface mobile rápida, offline-first e com transições suaves, solucionando a lentidão e falta de suporte offline de plataformas web comuns.",
+    "keyFeatures": [
+      "Cache local offline-first utilizando Room Database.",
+      "Sincronização em segundo plano via WorkManager.",
+      "Filtros avançados de categorias, plataformas e ano de lançamento.",
+      "Design de cards baseado em material shape animations com Jetpack Compose."
+    ],
+    "technicalChallenges": [
+      "Desafio: Otimizar o tempo de resposta da API de catálogo que entregava payloads massivos.",
+      "Solução: Implementamos compressão GZIP nas chamadas, paginação eficiente com a biblioteca Paging 3 e mapeamento otimizado de DTOs para modelos de domínio."
+    ],
+    "learnings": [
+      "Aprofundamento em paginação reativa com Flow e Paging 3 no Jetpack Compose.",
+      "Melhores práticas de modularização no Gradle para separar módulos de domínio, data e apresentação."
+    ]
+  },
+  {
+    "id": "taskflow-mobile",
+    "title": "TaskFlow Mobile",
+    "type": "android",
+    "categoryLabel": "Android App",
+    "description": "Aplicativo de produtividade pessoal com organização de tarefas, filtros, estados, suporte a offline-first e sincronização com API.",
+    "longDescription": "O TaskFlow Mobile é um aplicativo de gerenciamento de tarefas desenvolvido com Kotlin e Jetpack Compose, focado em minimalismo e velocidade. Segue estritamente a Clean Architecture e os princípios SOLID. O app conta com suporte a temas dinâmicos (Material You), notificações locais inteligentes (lembretes recorrentes) e sincronização automatizada com uma API remota quando há conexão com a internet.",
+    "technologies": ["Kotlin", "Jetpack Compose", "MVVM", "Coroutines", "Room", "Hilt", "WorkManager", "REST API"],
+    "image": "taskflow-mobile",
+    "githubUrl": "https://github.com/alex-dev/taskflow-mobile",
+    "demoUrl": "",
+    "playUrl": "",
+    "featured": true,
+    "problemSolved": "Auxiliar usuários a organizarem suas rotinas diárias com um app que carrega instantaneamente, funciona 100% offline e sincroniza sem conflitos no momento em que a rede for reestabelecida.",
+    "keyFeatures": [
+      "Gerenciamento de tarefas em colunas e listas com tags coloridas.",
+      "Alarmes agendados em segundo plano via AlarmManager.",
+      "Banco de dados Room criptografado com SQLCipher para segurança de dados do usuário.",
+      "Visualização de estatísticas semanais de tarefas concluídas com gráficos interativos."
+    ],
+    "technicalChallenges": [
+      "Desafio: Sincronizar dados bidirecionais sem duplicar ou sobrescrever tarefas atualizadas offline.",
+      "Solução: Criação de um algoritmo de conciliação baseado em timestamps e estados ('dirty flag', 'deleted flag') para resolver conflitos de alteração local e remota."
+    ],
+    "learnings": [
+      "Uso avançado de alarmes precisos no Android 13+ respeitando as novas restrições de bateria.",
+      "Injeção de dependências modularizada usando Hilt."
+    ]
+  },
+  {
+    "id": "neon-starfall",
+    "title": "Neon Starfall",
+    "type": "game",
+    "categoryLabel": "Web Game",
+    "description": "Shooter espacial 2D frenético com foco em game-feel, partículas brilhantes, câmera shake e combate contra chefes desafiadores.",
+    "longDescription": "Neon Starfall é um web game arcade de tiro espacial vertical. O objetivo foi criar uma experiência extremamente satisfatória ao toque (game-feel), aplicando efeitos de screen shake calibrados, partículas que simulam poeira espacial e propulsão, flash nos inimigos ao receberem dano, congelamento momentâneo de frames em impactos críticos (hitstop) e uma trilha sonora sintetizada pulsante. Possui chefes com inteligência artificial baseada em máquinas de estados finitos (FSM).",
+    "technologies": ["Godot", "GDScript", "Shaders", "Particles", "WebAudio API"],
+    "image": "neon-starfall",
+    "githubUrl": "https://github.com/alex-dev/neon-starfall",
+    "demoUrl": "",
+    "playUrl": "playable-game-neon-starfall",
+    "featured": true,
+    "problemSolved": "Proporcionar um shooter retro moderno diretamente no navegador que rode a 60fps constantes mesmo em dispositivos móveis e possua sensação física de impacto nas ações de tiro.",
+    "keyFeatures": [
+      "Controles ultra-responsivos para teclado, mouse ou toque na tela.",
+      "Shaders customizados em GLSL para distorções de escudo e efeitos de neon brilhante.",
+      "Comportamento de chefes procedural e dinâmico.",
+      "Sistema de som adaptativo baseado em WebAudio."
+    ],
+    "technicalChallenges": [
+      "Desafio: Quedas de taxa de quadros (frame drops) na Web ao spawnar centenas de projéteis e partículas simultaneamente.",
+      "Solução: Implementamos um sistema de Object Pooling para reutilização de projéteis e limitamos o ciclo de vida das partículas, reduzindo chamadas de alocação de memória no garbage collector."
+    ],
+    "learnings": [
+      "Otimização de WebGL exportado pelo Godot Engine.",
+      "Domínio de equações matemáticas para curvas de atenuação de câmera shake e movimentação senoidal de inimigos."
+    ],
+    "gameplay": {
+      "controls": [
+        { "action": "Mover Nave", "key": "Setas ou WASD / Arrastar Toque" },
+        { "action": "Atirar", "key": "Espaço / Clique Esquerdo / Automático" },
+        { "action": "Bomba Especial", "key": "Tecla X ou Clique Direito" }
+      ],
+      "mechanics": [
+        "Multiplicador de Pontuação por Combos de Destruição Rápida.",
+        "Absorção de núcleos de neon para recarregar escudo protetor.",
+        "Ataques de chefes em fases (Boss Phases) com padrões de projéteis bullet-hell."
+      ]
+    }
+  },
+  {
+    "id": "alien-rogue",
+    "title": "Alien Rogue",
+    "type": "game",
+    "categoryLabel": "Desktop Game",
+    "description": "Roguelike 2D de ação onde você controla um alienígena explorando planetas hostis procedurais e enfrentando hordas de inimigos.",
+    "longDescription": "Alien Rogue é um jogo de ação no estilo roguelike de visão top-down. Os jogadores exploram planetas alienígenas gerados proceduralmente através de algoritmos de Cellular Automata (autômatos celulares). Cada planeta contém recursos únicos que podem ser coletados para realizar melhorias biológicas permanentes. A Inteligência Artificial dos inimigos usa Pathfinding (A*) eficiente para perseguir e cercar o jogador pelas cavernas procedurais.",
+    "technologies": ["Unity", "C#", "Procedural Generation", "Pathfinding A*", "2D Physics"],
+    "image": "alien-rogue",
+    "githubUrl": "https://github.com/alex-dev/alien-rogue",
+    "demoUrl": "https://itch.io/placeholder-alien-rogue",
+    "playUrl": "",
+    "featured": true,
+    "problemSolved": "Criar mapas de cavernas orgânicas que pareçam naturais e ofereçam desafios diferentes a cada partida, sem gerar caminhos inacessíveis.",
+    "keyFeatures": [
+      "Algoritmo de Geração de Cavernas baseado em Cellular Automata com validação de conectividade.",
+      "Árvore de evolução de DNA com mais de 30 mutações genéticas de habilidades.",
+      "IA inimiga avançada que flanqueia o jogador e se agrupa em hordas.",
+      "Sistema de iluminação dinâmica 2D para criar atmosfera misteriosa."
+    ],
+    "technicalChallenges": [
+      "Desafio: Computar o algoritmo de A* Pathfinding para mais de 100 monstros na tela ao mesmo tempo em dispositivos menos potentes.",
+      "Solução: Implementamos divisão espacial em setores e atualizações parciais de rotas das IAs de forma assíncrona usando o C# Job System da Unity, diluindo o processamento ao longo de vários frames."
+    ],
+    "learnings": [
+      "Estruturação e manipulação de matrizes de ruído para geração procedural.",
+      "Programação assíncrona paralela com Unity Jobs e Burst Compiler."
+    ]
+  },
+  {
+    "id": "game-verse-api",
+    "title": "Game Verse API",
+    "type": "backend",
+    "categoryLabel": "Backend API",
+    "description": "API REST para autenticação, catálogo de jogos, perfis de usuários, upload de imagens e integração com serviços externos.",
+    "longDescription": "A Game Verse API é o cérebro por trás da plataforma Game Verse. É um serviço robusto e seguro escrito em Java com Spring Boot. A API expõe endpoints RESTful protegidos por tokens JWT, gerencia perfis de usuários, armazena avaliações de jogos e lida com o upload de avatares com compressão automática. Possui cobertura de testes automatizados e utiliza o Flyway para migrações contínuas de banco de dados.",
+    "technologies": ["Java", "Spring Boot", "Spring Security", "JWT", "PostgreSQL", "Flyway", "Docker", "REST API"],
+    "image": "game-verse-api",
+    "githubUrl": "https://github.com/alex-dev/game-verse-api",
+    "demoUrl": "",
+    "playUrl": "",
+    "featured": true,
+    "problemSolved": "Fornecer uma API resiliente, escalável, com suporte a cache e controle de acesso estrito para proteger e servir dados da plataforma Game Verse.",
+    "keyFeatures": [
+      "Autenticação Stateless baseada em JWT com controle de papéis de usuário (Roles).",
+      "Banco de dados PostgreSQL com controle de versionamento via Flyway.",
+      "Cache de consultas repetitivas de jogos com Redis.",
+      "Upload e otimização automatizada de imagens no Amazon S3 ou armazenamento local estruturado."
+    ],
+    "technicalChallenges": [
+      "Desafio: Garantir segurança contra ataques de força bruta no endpoint de login e reduzir a carga do banco em requisições de leitura de catálogo.",
+      "Solução: Implementamos Rate Limiting com bucket4j para prevenir abusos, e integramos Spring Cache com Redis para retornar os dados de jogos em cache em milissegundos."
+    ],
+    "learnings": [
+      "Configuração detalhada de filtros do Spring Security e gerenciamento do ciclo de vida de tokens JWT.",
+      "Escrita de migrações SQL limpas e reversíveis com o Flyway."
+    ]
+  }
+]

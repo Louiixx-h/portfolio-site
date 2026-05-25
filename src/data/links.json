@@ -1,0 +1,51 @@
+[
+  {
+    "id": "github",
+    "title": "GitHub",
+    "icon": "Github",
+    "url": "https://github.com/alex-dev",
+    "description": "Explore meus repositórios de código aberto, projetos pessoais, frameworks Android e códigos de jogos."
+  },
+  {
+    "id": "linkedin",
+    "title": "LinkedIn",
+    "icon": "Linkedin",
+    "url": "https://linkedin.com/in/alex-dev",
+    "description": "Veja minha rede profissional, histórico corporativo, recomendações e compartilhe conhecimentos técnicos."
+  },
+  {
+    "id": "itchio",
+    "title": "Itch.io",
+    "icon": "Gamepad2",
+    "url": "https://alex-dev.itch.io",
+    "description": "Jogue meus protótipos de jogos 2D, experimentos de jams e projetos feitos em Godot e Unity diretamente no navegador."
+  },
+  {
+    "id": "googleplay",
+    "title": "Google Play",
+    "icon": "Play",
+    "url": "https://play.google.com/store/apps/developer?id=AlexDev",
+    "description": "Veja os aplicativos Android nativos que publiquei na loja oficial do Google."
+  },
+  {
+    "id": "blog",
+    "title": "Blog Técnico",
+    "icon": "BookOpen",
+    "url": "https://dev.to/alex-dev",
+    "description": "Leia meus artigos semanais detalhando desafios no Android, arquitetura Clean, física 2D e otimização em jogos."
+  },
+  {
+    "id": "resume",
+    "title": "Currículo PDF",
+    "icon": "FileText",
+    "url": "https://example.com/cv-alex-silva.pdf",
+    "description": "Faça o download do meu currículo completo atualizado detalhando minha carreira profissional e qualificações."
+  },
+  {
+    "id": "email",
+    "title": "Email de Contato",
+    "icon": "Mail",
+    "url": "mailto:alex.silva.dev@example.com",
+    "description": "Fale diretamente comigo para oportunidades profissionais, colaboração em projetos de games ou bater um papo de tecnologia."
+  }
+]
